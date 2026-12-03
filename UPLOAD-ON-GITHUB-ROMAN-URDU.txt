@@ -1,0 +1,24 @@
+HS JEWELERS & COSMETICS — APK BANANE KA ASAN TAREEQA
+
+Aapki GitHub repository pehle se bani hui hai: alphawifi/hs-jewelers-android
+
+1) Is ZIP file ko mobile mein download karein.
+2) File Manager > Downloads mein ZIP par tap karke Extract karein.
+3) Extract hone ke baad HS_Jewelers_Android_App folder kholein.
+4) Is folder ke ANDAR jo files/folders hain, un sab ko GitHub repository ke root mein upload karein. Folder ko dobara andar upload na karein.
+5) Zaroori: .github naam ka hidden folder bhi upload hona chahiye. Agar nazar na aaye to File Manager settings mein Show hidden files on karein.
+6) GitHub repository mein Add file > Upload files par ja kar extracted files/folders select karein.
+7) Neeche Commit changes dabayein.
+8) Repository ke Actions tab mein Build HS Jewelers Android APK workflow kholein. Build complete hone par green tick aayega.
+9) Completed run khol kar neeche Artifacts mein HS-Jewelers-Android-APK download karein.
+10) Artifact ZIP extract karein. Andar app-debug.apk hogi. Isi APK ko Android par install ya WhatsApp se share kar sakte hain.
+
+APP KI KHUBIYAN
+- Aapka diya hua HS Jewelers & Cosmetics logo splash screen aur app icon mein use hota hai.
+- App aapki online shop https://take.app/hsjewelers kholta hai.
+- Internet connection zaroori hai.
+
+ZAROORI BAAT
+- Is ZIP mein Android app ka source project hai, APK file nahi. GitHub Actions APK banayega.
+- Offers ki push notifications abhi active nahi hain. Un ke liye Firebase/notification service setup, app credentials aur testing chahiye. Jab tak setup mukammal na ho, customers ko offer notifications jane ka wada na karein.
+- Yeh debug APK testing aur direct sharing ke liye hai; Google Play Store par publish nahi hoti.
